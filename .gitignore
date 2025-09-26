@@ -1,0 +1,73 @@
+# ========== Unity ==========
+.plastic/
+
+# OSごとの不要ファイル
+.DS_Store
+Thumbs.db
+
+# Unity生成ファイル
+[Ll]ibrary/
+[Tt]emp/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+obj/
+Temp/
+
+# Unity自動生成のVS/IDE関連
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Rider
+.idea/
+*.sln.iml
+
+# ビルド成果物
+*.apk
+*.aab
+*.unitypackage
+*.app
+*.exe
+*.dll
+*.class
+*.jar
+
+# Crash/報告ファイル
+sysinfo.txt
+
+# ========== Visual Studio Code ==========
+.vscode/
+.history/
+.vs/
+
+# ========== その他 ==========
+# パッケージのキャッシュ（必要なら除外解除可）
+[Pp]ackages/com.unity.package-manager/
+Assets/Fonts
+Assets/TextMesh Pro/*
+
+# アセットストアのダウンロードキャッシュ
+AssetStoreTools*
+
+# ========== ライブラリ ==========
+Assets/Photon/*
+Assets/ParrelSync/*
+
+# ========== Unity 保持したいもの ==========
+# 保持したい設定
+!ProjectSettings/
+!Packages/
